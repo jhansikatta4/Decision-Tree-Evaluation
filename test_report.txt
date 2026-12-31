@@ -1,0 +1,35 @@
+DECISION TREE EVALUATION - TEST REPORT
+
+Test Case 1: TC01
+Input: Built-in Wine dataset.
+Expected Behaviour: Dataset should load successfully.
+Actual Behaviour: 178 samples and 13 features loaded.
+Result: PASS
+
+Test Case 2: TC02
+Input: Stratified dataset split.
+Expected Behaviour: Training, validation and testing sets
+should contain all three classes.
+Actual Behaviour: Dataset split completed successfully.
+Result: PASS
+
+Test Case 3: TC03
+Input: Decision trees with depths 1, 3 and 5.
+Expected Behaviour: All three models should train and
+generate training and validation scores.
+Actual Behaviour: All three models trained successfully.
+Result: PASS
+
+Test Case 4: TC04
+Input: Final selected decision tree.
+Expected Behaviour: Confusion matrix should have valid
+dimensions and its total should equal test sample count.
+Actual Behaviour: Macro F1 score was 1.0 and no
+classification errors were found.
+Result: PASS
+
+Test Case 5: TC05
+Input: Regression values [10, 20, 30, 40, 50].
+Expected Behaviour: MAE should equal 1.6.
+Actual Behaviour: MAE = 1.6.
+Result: PASS

@@ -1,0 +1,25 @@
+PROJECT: Decision Tree Evaluation and Classification
+
+INPUT:
+Built-in Wine dataset from Scikit-learn.
+
+EXPECTED OUTPUT:
+Decision tree comparison, training and validation scores,
+confusion matrix, macro F1-score and classification error.
+
+ORDER OF OPERATIONS:
+1. Load the dataset.
+2. Split the dataset using stratified sampling.
+3. Train decision trees with depths 1, 3 and 5.
+4. Compare training and validation scores.
+5. Perform hyperparameter tuning.
+6. Select the best model.
+7. Evaluate using test data.
+8. Generate confusion matrix and macro F1-score.
+9. Explain one classification error.
+
+DEPENDENCIES:
+Python, NumPy, Pandas, Scikit-learn and Matplotlib.
+
+DATA PROVENANCE:
+Built-in Wine dataset provided by Scikit-learn.
